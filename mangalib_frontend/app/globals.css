@@ -1,11 +1,11 @@
 :root {
-  --bg: #f6fdf8;
-  --text: #0a2e17;
-  --muted: #5f7a68;
-  --card: #ffffff;
-  --ring: #81c784; /* soft green accent */
-  --border: #cde8d3;
-  --shadow: 0 8px 24px rgba(104, 187, 120, 0.15);
+  --bg: #0f1312;              /* deep charcoal background */
+  --text: #e8f5e9;            /* soft off-white text */
+  --muted: #8fa79a;           /* cool muted grey-green */
+  --card: #1a1f1d;            /* dark card surface */
+  --ring: #66ff99;            /* neon soft-green accent */
+  --border: #2a2f2d;          /* subtle borders */
+  --shadow: 0 8px 24px rgba(0, 0, 0, 0.45); /* deeper shadow */
 }
 
 /* Reset + layout */
@@ -58,7 +58,7 @@ html, body {
   border-radius: 12px;
   text-align: center;
   color: var(--muted);
-  background: color-mix(in oklab, var(--card) 85%, #d8f3dc);
+  background: color-mix(in oklab, var(--card) 70%, #0d2116);
 }
 
 /* Grid layout */
@@ -90,13 +90,17 @@ html, body {
 
 .card:hover {
   transform: translateY(-2px);
-  box-shadow: 0 12px 28px rgba(128, 203, 161, 0.25);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.6);
 }
 
 /* Media */
 .media {
   aspect-ratio: 16 / 9;
-  background: linear-gradient(180deg, rgba(129, 199, 132, 0.1), rgba(46, 125, 50, 0.05));
+  background: linear-gradient(
+    180deg,
+    rgba(102, 255, 153, 0.08),
+    rgba(20, 40, 30, 0.15)
+  );
 }
 
 .img {
@@ -140,7 +144,7 @@ html, body {
 .code {
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   font-size: .85em;
-  background: color-mix(in oklab, var(--border) 50%, transparent);
+  background: color-mix(in oklab, var(--border) 70%, #1a3a2b 20%);
   padding: .15rem .35rem;
   border-radius: 6px;
 }
@@ -164,4 +168,3 @@ html, body {
     transform: none;
   }
 }
-

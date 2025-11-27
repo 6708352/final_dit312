@@ -44,7 +44,7 @@ export default function Page() {
   return (
     <main className="container">
       <header className="header">
-        <h1 className="title">Manga Library</h1>
+        <h1 className="title">Manga Library 6708352 </h1>
         <p className="subtitle">Explore your favorite manga titles</p>
       </header>
 
